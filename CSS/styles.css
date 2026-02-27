@@ -1,0 +1,19 @@
+
+    .schedule-container{
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr; /* Time | Title | Speaker */
+            gap: 10px;
+            max-width: 800px;
+            margin: 20px auto;
+        }
+
+        .schedule-header {
+            font-weight: bold;
+            background-color: #f2f2f2;
+            padding: 10px;
+        }
+
+        .schedule-item {
+            padding: 10px;
+            border: 1px solid #ccc;
+        }
